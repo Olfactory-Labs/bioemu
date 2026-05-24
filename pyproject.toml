@@ -12,7 +12,7 @@
     "mdtraj>=1.9.9",
     "torch_geometric>=2.6.1",
     "torch>=2.6.0",
-    "modelcif==0.7",
+    "modelcif>=1.0,<2",
     "bio>=1.5.9",
     "fire==0.7.0",
     "huggingface-hub",
@@ -29,7 +29,7 @@
     "ml-collections",
     "absl-py",
     "tensorflow-cpu>=2.12.0",
-    "jax==0.4.35",
+    "jax>=0.4.35,<1",
   ]
   readme = "README.md"
 
@@ -46,7 +46,7 @@
   ]
   md = ["openmm==8.4.0", "openmm-cuda-12==8.4.0"]
   cuda = [
-    "jax[cuda12]==0.4.35",
+    "jax[cuda12]>=0.4.35,<1",
     "nvidia-cuda-nvcc-cu12==12.8.93",
   ]
 
